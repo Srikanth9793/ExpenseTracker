@@ -1,0 +1,7 @@
+D:\Senehacollege\ExpensiveTracker\ExpensiveTracker\bin\Debug\ExpensiveTracker.exe.config
+D:\Senehacollege\ExpensiveTracker\ExpensiveTracker\bin\Debug\ExpensiveTracker.exe
+D:\Senehacollege\ExpensiveTracker\ExpensiveTracker\bin\Debug\ExpensiveTracker.pdb
+D:\Senehacollege\ExpensiveTracker\ExpensiveTracker\obj\Debug\ExpensiveTracker.csproj.AssemblyReference.cache
+D:\Senehacollege\ExpensiveTracker\ExpensiveTracker\obj\Debug\ExpensiveTracker.csproj.CoreCompileInputs.cache
+D:\Senehacollege\ExpensiveTracker\ExpensiveTracker\obj\Debug\ExpensiveTracker.exe
+D:\Senehacollege\ExpensiveTracker\ExpensiveTracker\obj\Debug\ExpensiveTracker.pdb
